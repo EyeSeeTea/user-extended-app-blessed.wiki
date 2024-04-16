@@ -44,9 +44,7 @@ https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/user_ex
 
 ### Supported by
 
-The  [Norwegian Refugee Council](https://www.nrc.no/) (NRC) is a non-governmental, humanitarian organisation with 60 years of experience in helping to create a safer and more dignified life for refugees and internally displaced people. NRC advocates for the rights of displaced populations and offers assistance within the shelter, education, emergency food security, legal assistance, and water, sanitation and hygiene sectors.
-
-[World Health Organization](https://www.who.int/) (WHO) is an agency of the United Nations that is concerned with international public health. Among its responsibilities, WHO counts with the following ones: Provide leadership on matters critical to health and engaging in partnerships where joint action is needed, shape the research agenda and stimulating the generation, translation and dissemination of valuable knowledge, set norms and standards and promoting and monitoring their implementation, articulate ethical and evidence-based policy options, provide technical support, catalysing change, and building sustainable institutional capacity and monitor the health situation and assessing health trends.
+This application has been funded by the the Norwegian Refugee Council (NRC), the WHO Global Malaria Programme, Samaritan’s Purse and Medecins Sans Frontières (MSF) to support countries in strengthening the collection and use of health data by using DHIS2.
 
 ### DHIS2 Versions
 
