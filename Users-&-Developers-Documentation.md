@@ -1,34 +1,34 @@
-**[User-Extended App](https://eyeseetea.github.io/user-extended-app-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) that provides a **quick, easy and integrated way to perform common operations to DHIS2 users**.
+**[User-Extended App](https://eyeseetea.github.io/user-extended-app-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) that provides a quick, easy and integrated way to perform common operations to DHIS2 users.
 
 ## Features
 
-- '''Landing page''': Displays a table of users with key information such as the userRoles, userGroups, Organization Units Capture and Organization Units Output that the user is a part of. Some fields in the list can be sorted (by clicking on the column header) and a single user or multiple users can be selected using the checkboxes. You can also filter by name, role, groups, organisation units, and see only the users whom you have managing permission over. The table layout (which columns are visible) is user-configurable.
+- **Landing page**: Displays a table of users with key information such as the userRoles, userGroups, Organization Units Capture and Organization Units Output that the user is a part of. Some fields in the list can be sorted (by clicking on the column header) and a single user or multiple users can be selected using the checkboxes. You can also filter by name, role, groups, organisation units, and see only the users whom you have managing permission over. The table layout (which columns are visible) is user-configurable.
 
-- '''Show details''': Behaves as the regular show details in any DHIS2 instance. It shows a right side panel with some information about the user. This is also the action by default when clicking a row.
+- **Show details**: Behaves as the regular show details in any DHIS2 instance. It shows a right side panel with some information about the user. This is also the action by default when clicking a row.
 
-- '''Copy in User''': Implemented for single selection, it allows for a user to selectively copy over its userRoles, userGroups, OUCapture and OUOutput to one or multiple users. It also has the option of choosing a merge or replace update strategy.
+- **Copy in User**: Implemented for single selection, it allows for a user to selectively copy over its userRoles, userGroups, OUCapture and OUOutput to one or multiple users. It also has the option of choosing a merge or replace update strategy.
 
-- '''Assign to organisation units capture''': Implemented for single and multiple selections, it allows setting Data capture and maintenance organisation units capture.
+- **Assign to organisation units capture**: Implemented for single and multiple selections, it allows setting Data capture and maintenance organisation units capture.
 
-- '''Assign to organisation units output''': Implemented for single and multiple selections, it allows setting Data output and analysis organisation units.
+- **Assign to organisation units output**: Implemented for single and multiple selections, it allows setting Data output and analysis organisation units.
 
-- '''Assign roles''': Implemented for single and multiple selections, you can assign roles to one or several users.
+- **Assign roles**: Implemented for single and multiple selections, you can assign roles to one or several users.
 
-- '''Assign to groups''': Implemented for single and multiple selections, you can assign user groups to one or several users.
+- **Assign to groups**: Implemented for single and multiple selections, you can assign user groups to one or several users.
 
-- '''Edit''': Shortcut to regular DHIS2 user management app.
+- **Edit**: Shortcut to regular DHIS2 user management app.
 
-- '''Disable/Enable''': Disable or enable users in single or multiple selections.
+- **Disable/Enable**: Disable or enable users in single or multiple selections.
 
-- '''Remove''': Implemented for single and multiple selections, you can remove users.
+- **Remove**: Implemented for single and multiple selections, you can remove users.
 
-- '''Replicate users''': Implemented for single mode only, you can create multiple users using a user as template. Currently two modes are available: 'From Template' and 'From Table'.
+- **Replicate users**: Implemented for single mode only, you can create multiple users using a user as template. Currently two modes are available: 'From Template' and 'From Table'.
 
-- '''Export:''' Exports and downloads the table of users to a CSV file.
+- **Export**: Exports and downloads the table of users to a CSV file.
 
-- '''Import''': Imports a CSV file of users.
+- **Import**: Imports a CSV file of users.
 
-In single mode, it works as the regular DHIS2 vanilla feature. For multiple selections, the changes can be saved using one of two strategies: ''merge'' or ''replace''. The merge strategy will add the selected values to the current values each user had, no values will be removed. Replace, on the other hand, overrides any previous values and keeps only those selected in this dialog.
+**In single mode**, it works as the regular DHIS2 vanilla feature. **For multiple selections**, the changes can be saved using one of two strategies: _merge_ or _replace_. The **merge strategy will add the selected values to the current ones** each user has, no values will be removed. **Replace**, on the other hand, o**verrides any previous values** and keeps only those selected in this dialog.
 
 <p align="center">
   <img src="
