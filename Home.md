@@ -287,41 +287,12 @@ In this mode you will create new users and specify:
 
 ### Summary of actions
 
-{|
-! '''Action'''
-! '''Mode'''
-|-
-| '''Show details'''
-| Single
-|-
-| '''Copy In User'''
-| Single
-|-
-| '''Assign to organisation units capture'''
-| Single / Multiple (merge/replace)
-|-
-| '''Assign to organisation units output'''
-| Single / Multiple (merge/replace)
-|-
-| '''Assign roles'''
-| Single / Multiple (merge/replace)
-|-
-| '''Assign to groups'''
-| Single / Multiple (merge/replace)
-|-
-| '''Remove'''
-| Single / Multiple
-|-
-| '''Edit'''
-| Single
-|-
-| '''Disable/Enable'''
-| Single / Multiple
-|-
-| '''Replicate User (from template/table)'''
-| Single
-|}
 
+## MULTILINGUAL SUPPORT
+
+User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
+
+In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor. EyeSeeTea can share access to any translator (using their email address) as per request. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. Terms need to be exported and a new version has to be released. 
 
 ## Feedback
 
@@ -329,11 +300,5 @@ A feedback button can be found at all times at the bottom of the page. Please us
 
 Once all selections are satisfied, you will move to the next screen where a detailed description is provided.
 
-Finally clicking on submit will create an issue in the blessed repository. This issue will contain a screenshot with the highlighted and hidden areas together with the description and some information regarding the user browser, platform, etc. All issues can be found at [https://github.com/EyeSeeTea/user-app-blessed/issues ''https://github.com/EyeSeeTea/user-extended-app-blessed/issues''] or ''[https://waffle.io/EyeSeeTea/user-app-blessed https://waffle.io/EyeSeeTea/][https://github.com/EyeSeeTea/user-app-blessed/issues user-extended-app][https://waffle.io/EyeSeeTea/user-app-blessed -blessed].''
-
-## MULTILINGUAL SUPPORT
-
-User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n ''https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n'']. In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor.
-
-'''EyeSeeTea can share access to any translator (using their email address) as per request'''. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. '''Terms need to be exported and a new version has to be released.''' Find below a couple of screenshots of the intuitive POEditor graphical interface.
+Finally clicking on submit will create an issue in the blessed repository. This issue will contain a screenshot with the highlighted and hidden areas together with the description and some information regarding the user browser, platform, etc. All issues can be found at https://github.com/EyeSeeTea/user-app-blessed/issues
 
