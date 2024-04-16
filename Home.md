@@ -1,4 +1,4 @@
-User-Extended App is a DHIS2 Web Application that provides an easy and integrated way to perform common operations to DHIS2 users which would be burdensome to perform using the in-built DHIS2 User management application.
+**User-Extended App** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) that provides a **quick, easy and integrated way to perform common operations to DHIS2 users**.
 
 ## Features
 
@@ -56,101 +56,7 @@ For each release, you can find a brief description of the changes, improvements 
 
 The Software has been licensed as GPLv3 and the License can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt)
 
-## Development Environment
-
-### Prerequisites
-
-Make sure you have, at least, the following versions of ''node'' and ''npm'':
-
-`node version v16.11.10 or higher.`
-
-`npm version v6.14.15 or higher.`
-
-Use the following commands to check your current versions:
-
-`node -v`
-
-`npm -v`
-
-### Getting started
-
-Clone the repository from github and checkout the development branch with the following commands:
-
-`git clone https://github.com/EyeSeeTea/user-extended-app`
-
-`git checkout development`
-
-Install the dependencies:
-
-`npm install`
-
-This app uses a special version of d2-ui so you will have to clone this module from github and checkout the ''user-extended-app'' branch, as follows:
-
-`git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']`
-
-`git checkout user-extended-app`
-
-Then you will have to install the dependencies and build the repo:
-
-`npm install`
-
-`npm run build-only`
-
-Finally you will have to link the application with the local module using:
-
-`npm link // runs inside d2-ui`
-
-`npm link d2-ui // runs inside user-extended-app`
-
-To set up your DHIS2 instance so that it works with the development service, you will need to add the development server’s address to the CORS whitelist. You can do this within the DHIS2 Settings app under the '''Access''' section. Upon selecting the access tab, add ''http://localhost:8081'' -and any other development URL- to the CORS Whitelist.
-
-The starter app will look for a DHIS 2 development instance configuration in ‘$DHIS2_HOME/config’. So for example if your ''DHIS2_HOME'' environment variable is set to ''~/.dhis2'', the starter app will look for ''/.dhis2/config.js'' and then ''~/.dhis2/config.json'' and load the first one it can find. If no environment variable is defined or no file can be found, the application will try to load the configuration from the application root folder (typically user-extended-app). Assuming your code is at ''~/user-extended-app'', the app will try to load ''~/user-extended-app/config.js'' and afterwards ''~/user-extended-app/config.json''. You can find a template for this file in the root, ''config.js.template'', Rename and modify it with the appropriate parameters.
-
-The config should export an object with the properties ''baseUrl'' and ''authorization'', where authorization is the base64-encoding of your username and password. If no config is found, the default ''baseUrl'' is ''http://localhost:8080'' and the default username and password is ''admin'' and ''district'', respectively. See ''webpack.config.js'' for more details.
-
-This should enable you to run the following node commands:
-
-To run the development server:
-
-`npm start`
-
-If d2-ui has been changed, you will have to rebuild it:
-
-`npm run build-only // at d2-ui folder`
-
-To check the code style for both the JS and SCSS files, run:
-
-`npm run lint`
-
-To build the app for production:
-
-`cp app-config/app-config-[ORG].json app-config.json`
-
-`npm build`
-
-
-
-## Technology/Frameworks
-
-### React
-
-[React](https://facebook.github.io/react/) is the "view" part of the front-end applications, it has a component based architecture. At DHIS2 we also take advantage of the JSX syntax that is generally used with React.
-
-### d2, d2-ui
-
-[d2](https://github.com/dhis2/d2) is the DHIS2 abstraction library that allows you to communicate with the DHIS2 api in a programmatic way. [d2-ui](https://github.com/dhis2/d2-ui) is the user-interface component library built on top of d2 to allow reusing common components for DHIS2 applications. d2-ui also contains our own application that wires code through its "stores" and "actions".
-
-### material-ui
-
-d2-ui makes use of [material-ui](http://www.material-ui.com) for rendering more basic components like text fields and lists. It is therefore quite useful to look into this library too when building DHIS2 apps and making use of d2-ui.
-
-## Multilingual Support
-
-User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
-
-In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor. EyeSeeTea can share access to any translator (using their email address) as per request. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. Terms need to be exported and a new version has to be released. 
-
-## APPLICATION: How to use
+## APPLICATION: HOW TO USE
 
 ### Landing Page
 
@@ -285,6 +191,102 @@ In this mode you will create new users and specify:
 
 
 ![Summary of actions: Show details Copy In User Assign to organisation units capture Assign to organisation units output Assign roles Assign to groups Remove Edit Disable/Enable Replicate User (from template/table)](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/summary_actions.png)
+
+
+
+## Development Environment
+
+### Prerequisites
+
+Make sure you have, at least, the following versions of ''node'' and ''npm'':
+
+`node version v16.11.10 or higher.`
+
+`npm version v6.14.15 or higher.`
+
+Use the following commands to check your current versions:
+
+`node -v`
+
+`npm -v`
+
+### Getting started
+
+Clone the repository from github and checkout the development branch with the following commands:
+
+`git clone https://github.com/EyeSeeTea/user-extended-app`
+
+`git checkout development`
+
+Install the dependencies:
+
+`npm install`
+
+This app uses a special version of d2-ui so you will have to clone this module from github and checkout the ''user-extended-app'' branch, as follows:
+
+`git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']`
+
+`git checkout user-extended-app`
+
+Then you will have to install the dependencies and build the repo:
+
+`npm install`
+
+`npm run build-only`
+
+Finally you will have to link the application with the local module using:
+
+`npm link // runs inside d2-ui`
+
+`npm link d2-ui // runs inside user-extended-app`
+
+To set up your DHIS2 instance so that it works with the development service, you will need to add the development server’s address to the CORS whitelist. You can do this within the DHIS2 Settings app under the '''Access''' section. Upon selecting the access tab, add ''http://localhost:8081'' -and any other development URL- to the CORS Whitelist.
+
+The starter app will look for a DHIS 2 development instance configuration in ‘$DHIS2_HOME/config’. So for example if your ''DHIS2_HOME'' environment variable is set to ''~/.dhis2'', the starter app will look for ''/.dhis2/config.js'' and then ''~/.dhis2/config.json'' and load the first one it can find. If no environment variable is defined or no file can be found, the application will try to load the configuration from the application root folder (typically user-extended-app). Assuming your code is at ''~/user-extended-app'', the app will try to load ''~/user-extended-app/config.js'' and afterwards ''~/user-extended-app/config.json''. You can find a template for this file in the root, ''config.js.template'', Rename and modify it with the appropriate parameters.
+
+The config should export an object with the properties ''baseUrl'' and ''authorization'', where authorization is the base64-encoding of your username and password. If no config is found, the default ''baseUrl'' is ''http://localhost:8080'' and the default username and password is ''admin'' and ''district'', respectively. See ''webpack.config.js'' for more details.
+
+This should enable you to run the following node commands:
+
+To run the development server:
+
+`npm start`
+
+If d2-ui has been changed, you will have to rebuild it:
+
+`npm run build-only // at d2-ui folder`
+
+To check the code style for both the JS and SCSS files, run:
+
+`npm run lint`
+
+To build the app for production:
+
+`cp app-config/app-config-[ORG].json app-config.json`
+
+`npm build`
+
+
+
+## Technology/Frameworks
+
+### React
+
+[React](https://facebook.github.io/react/) is the "view" part of the front-end applications, it has a component based architecture. At DHIS2 we also take advantage of the JSX syntax that is generally used with React.
+
+### d2, d2-ui
+
+[d2](https://github.com/dhis2/d2) is the DHIS2 abstraction library that allows you to communicate with the DHIS2 api in a programmatic way. [d2-ui](https://github.com/dhis2/d2-ui) is the user-interface component library built on top of d2 to allow reusing common components for DHIS2 applications. d2-ui also contains our own application that wires code through its "stores" and "actions".
+
+### material-ui
+
+d2-ui makes use of [material-ui](http://www.material-ui.com) for rendering more basic components like text fields and lists. It is therefore quite useful to look into this library too when building DHIS2 apps and making use of d2-ui.
+
+## Multilingual Support
+
+User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
+
+In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor. EyeSeeTea can share access to any translator (using their email address) as per request. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. Terms need to be exported and a new version has to be released. 
 
 
 ## Feedback
