@@ -30,24 +30,17 @@ User-Extended App is a DHIS2 Web Application that provides an easy and integrate
 
 In single mode, it works as the regular DHIS2 vanilla feature. For multiple selections, the changes can be saved using one of two strategies: ''merge'' or ''replace''. The merge strategy will add the selected values to the current values each user had, no values will be removed. Replace, on the other hand, overrides any previous values and keeps only those selected in this dialog.
 
-## Developed by 
+## General Aspects
+
+### Developed by 
 
 [EyeSeeTea]( https://eyeseetea.com/) (EST) is a Spanish technological consulting company. EST's main mission is to make technology useful for human development through science and non-profit organizations. The EST staff is composed of engineers and computer scientists with a wide array of experience in biological science, telecommunications and cooperation for development.
 
-## Supported by
+### Supported by
 
 The  [Norwegian Refugee Council](https://www.nrc.no/) (NRC) is a non-governmental, humanitarian organisation with 60 years of experience in helping to create a safer and more dignified life for refugees and internally displaced people. NRC advocates for the rights of displaced populations and offers assistance within the shelter, education, emergency food security, legal assistance, and water, sanitation and hygiene sectors.
 
 [World Health Organization](https://www.who.int/) (WHO) is an agency of the United Nations that is concerned with international public health. Among its responsibilities, WHO counts with the following ones: Provide leadership on matters critical to health and engaging in partnerships where joint action is needed, shape the research agenda and stimulating the generation, translation and dissemination of valuable knowledge, set norms and standards and promoting and monitoring their implementation, articulate ethical and evidence-based policy options, provide technical support, catalysing change, and building sustainable institutional capacity and monitor the health situation and assessing health trends.
-
-
-## General Aspects
-
-At the moment, there is only a single branch (''master'') which contains the latest stable version.
-
-### Software License
-
-The Software has been licensed as GPLv3 and the License can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt)
 
 ### DHIS2 Versions
 
@@ -58,6 +51,10 @@ This application has been specifically developed for DHIS2 versions 2.35-2.38.
 A list of the existing releases can be found at [https://github.com/EyeSeeTea/user-app-blessed/releases](https://github.com/EyeSeeTea/user-app-blessed/releases).
 
 For each release, you can find a brief description of the changes, improvements and fixes, the source code and a zip file that can be deployed in any DHIS2 Instance.
+
+### Software License
+
+The Software has been licensed as GPLv3 and the License can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/master/license.txt)
 
 ## Development Environment
 
