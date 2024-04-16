@@ -36,12 +36,12 @@ In single mode, it works as the regular DHIS2 vanilla feature. For multiple sele
 
 ## Supported by
 
-The  [Norwegian Refugee Council](https://www.nrc.no/)(NRC) is a non-governmental, humanitarian organisation with 60 years of experience in helping to create a safer and more dignified life for refugees and internally displaced people. NRC advocates for the rights of displaced populations and offers assistance within the shelter, education, emergency food security, legal assistance, and water, sanitation and hygiene sectors.
+The  [Norwegian Refugee Council](https://www.nrc.no/) (NRC) is a non-governmental, humanitarian organisation with 60 years of experience in helping to create a safer and more dignified life for refugees and internally displaced people. NRC advocates for the rights of displaced populations and offers assistance within the shelter, education, emergency food security, legal assistance, and water, sanitation and hygiene sectors.
 
 [World Health Organization](https://www.who.int/) (WHO) is an agency of the United Nations that is concerned with international public health. Among its responsibilities, WHO counts with the following ones: Provide leadership on matters critical to health and engaging in partnerships where joint action is needed, shape the research agenda and stimulating the generation, translation and dissemination of valuable knowledge, set norms and standards and promoting and monitoring their implementation, articulate ethical and evidence-based policy options, provide technical support, catalysing change, and building sustainable institutional capacity and monitor the health situation and assessing health trends.
 
 
-## GENERAL ASPECTS
+## General Aspects
 
 At the moment, there is only a single branch (''master'') which contains the latest stable version.
 
@@ -65,45 +65,45 @@ For each release, you can find a brief description of the changes, improvements 
 
 Make sure you have, at least, the following versions of ''node'' and ''npm'':
 
-`- ''node'' version v16.11.10 or higher.`
+`node version v16.11.10 or higher.`
 
-`- ''npm'' version v6.14.15 or higher.`
+`npm version v6.14.15 or higher.`
 
 Use the following commands to check your current versions:
 
-`''node -v''`
+`node -v`
 
-`''npm -v''`
+`npm -v`
 
 ### Getting started
 
 Clone the repository from github and checkout the development branch with the following commands:
 
-`''git clone https://github.com/EyeSeeTea/user-extended-app''`
+`git clone https://github.com/EyeSeeTea/user-extended-app`
 
-`''git checkout development''`
+`git checkout development`
 
 Install the dependencies:
 
-`''npm install''`
+`npm install`
 
 This app uses a special version of d2-ui so you will have to clone this module from github and checkout the ''user-extended-app'' branch, as follows:
 
-`''git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']''`
+`git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']`
 
-`''git checkout user-extended-app''`
+`git checkout user-extended-app`
 
 Then you will have to install the dependencies and build the repo:
 
-`''npm install''`
+`npm install`
 
-`''npm run build-only''`
+`npm run build-only`
 
 Finally you will have to link the application with the local module using:
 
-`''npm link // runs inside d2-ui''`
+`npm link // runs inside d2-ui`
 
-`''npm link d2-ui // runs inside user-extended-app''`
+`npm link d2-ui // runs inside user-extended-app`
 
 To set up your DHIS2 instance so that it works with the development service, you will need to add the development server’s address to the CORS whitelist. You can do this within the DHIS2 Settings app under the '''Access''' section. Upon selecting the access tab, add ''http://localhost:8081'' -and any other development URL- to the CORS Whitelist.
 
@@ -115,21 +115,21 @@ This should enable you to run the following node commands:
 
 To run the development server:
 
-`''npm start''`
+`npm start`
 
 If d2-ui has been changed, you will have to rebuild it:
 
-`''npm run build-only // at d2-ui folder''`
+`npm run build-only // at d2-ui folder`
 
 To check the code style for both the JS and SCSS files, run:
 
-`''npm run lint''`
+`npm run lint`
 
 To build the app for production:
 
-`''cp app-config/app-config-[ORG].json app-config.json''`
+`cp app-config/app-config-[ORG].json app-config.json`
 
-`''npm build''`
+`npm build`
 
 
 
@@ -207,16 +207,16 @@ Multiple selection is allowed by clicking on the checkbox at the beginning of th
 
 A brief description of each of the context actions can be found as follows:
 
-### Show details
+#### Show details
 
 Implemented for single selection, it behaves as the regular ''show details'' in any DHIS2 instance. It shows a right side panel with some information about the user. This is also the action by default so that clicking on any row will show the right side panel.
 
-### Copy In User
+#### Copy In User
 
 This feature is implemented for single selection. '''It allows someone to copy over various features from a user to one or multiple user'''s. You may choose to copy roles, groups, organisation units capture and organisation units output simultaneously from one user to another using the toggles. You can also choose to copy the attribute values over using the '''merge''' or '''replace''' update strategy. Merge will add the values that are not included in the child user to the child user’s attribute. Replace will eliminate the child user’s attribute and put all of the parent’s values in its place. The modal screen and example is shown below. The toggle for the update strategy is in the top right and the toggles for the various attributes to copy over are on the bottom left if you scroll down.
 
 
-### Assign to organisation units capture
+#### Assign to organisation units capture
 
 Implemented for single and multiple selection. In single mode, it will work as the regular DHIS2 vanilla organisation units assignment. You can find this in the user form, a multi-select panel labeled ''Data capture and maintenance organisation units''. See DHIS2 Documentation for further information.
 
@@ -225,43 +225,41 @@ If multiple rows are selected, its behavior will be slightly different. First, '
 Which corresponds to dhis-web-user:
 
 
-### Assign to organisation units output 
+#### Assign to organisation units output 
 
 This does the same as the “''assign to organisation units capture”'' action, but setting the field ''Data output and analysis organisation units.''
 
-
-### Assign roles 
+#### Assign roles 
 
 Available for single and multiple selections, this action opens a multi-select dialog to assign one or more user roles to a user or set of users. The merge/replace strategies work the same way as the organisation unit dialogs.
 
 In the in-built Users app form:
 
-### Assign to groups 
+#### Assign to groups 
 
 Available for single and multiple selections, this action opens a multi-select dialog to assign one or more user groups to a user or set of users. The merge/replace strategies work the same way as the organisation unit dialogs.
 
 In the in-built Users app form:
 
-###  Remove 
+####  Remove 
 
 Available for single and multiple selections, this action removes a single user or multiple users.
 
-###  Edit 
+####  Edit 
 
 This action is available only on single selection mode. It opens a new window with a form to update various attributes of a user
 
-###  Enable/disable user 
+####  Enable/disable user 
 
 This action sets the user’s enabled/disabled status. Available for single and multiple users.
 
-###  Replicate user 
+####  Replicate user 
 
 This action is available only on single selection mode. It creates new users with the same '''profile information''', '''data capture/output organisation units''', '''user roles, user group''' membership, and '''dimension restrictions''' as the original user. At this moment, only [https://docs.dhis2.org/2.30/en/user/html/dhis2_user_manual_en_full.html#user_account_preferences ''user’s settings''] are not cloned, due to current API limitations.
 
 The replicate menu opens a sub-menu with two modes:
 
-
-####  From Template 
+#####  From Template 
 
 In this mode you will replicate users and specify:
 
@@ -271,7 +269,7 @@ In this mode you will replicate users and specify:
 
 This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, admin_5/District123_5''.
 
-#### From Table 
+##### From Table 
 
 In this mode you will create new users and specify:
 
@@ -286,7 +284,7 @@ In this mode you will create new users and specify:
 ![Summary of actions: Show details Copy In User Assign to organisation units capture Assign to organisation units output Assign roles Assign to groups Remove Edit Disable/Enable Replicate User (from template/table)](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/summary_actions.png)
 
 
-## MULTILINGUAL SUPPORT
+## Multilingual Support
 
 User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
 
