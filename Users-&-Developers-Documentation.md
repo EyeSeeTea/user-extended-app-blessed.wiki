@@ -72,18 +72,18 @@ The Landing Page displays a list of users with some attribute data. The list all
 
 The list of columns that are seen in the user table can be configured by clicking the gear icon "Layout settings" on the top/right table. This will open a modal dialog screen. The settings will be saved in the user’s private DHIS2 storage area.
 
+### Export
 
-### Export to CSV
+This feature exports the current filters and visible columns to a CSV or JSON. You can select which users will be exported by filtering by name, role, group, organization unit and output. You can also choose which columns will be exported by filtering out the columns as described in the layout settings section. After applying the user filters, column filters and other sorting features, click on the top/right icon of the header (up and down arrows) then click "Export to CVS" / "Export to JSON". A file containing the filtered users will be downloaded.
 
-This feature exports the current filters and visible columns to a CSV. You can select which users will be exported by filtering by name, role, group, organization unit and output. You can also choose which columns will be exported by filtering out the columns as described in the layout settings section. After applying the user filters, column filters and other sorting features, click on the top/right icon of the header (up and down arrows) then click "Export".
+You can also choose to export an empty template without any data.
 
-
-A CSV file (''users-DATA.csv'') containing the filtered users (unpaginated) will be downloaded:
+![csv_export](https://github.com/EyeSeeTea/user-extended-app-blessed/assets/108925044/7bf00820-dd9a-4cd2-a40d-2b42d221b5e8)
 
 
 ### Import from CSV
 
-To import a view (with predefined filters and sorting), click on the top/right icon of the header (up and down arrows) then click: "Import"
+To import a view (with predefined filters and sorting), click on the top/right icon of the header (up and down arrows) and choose "Import"
 
 A browser file-selector will open. Select a CSV file on your computer. An example of a CSV file is:
 
@@ -99,10 +99,9 @@ A browser file-selector will open. Select a CSV file on your computer. An exampl
 
 When the CSV file is selected, a dialog containing the data will open:
 
-Users with usernames that already exist in the system will be moved to the top of the table and highlighted. If you are sure you want to update those existing users, enable “Overwrite existing users”; then the row counter will still be highlighted (''INDEX-E''), but you’ll be able to proceed with the import:
+Users with usernames that already exist in the system will be moved to the top of the table and highlighted. If you are sure you want to update those existing users, enable “Overwrite existing users”; then the row counter will still be highlighted (''INDEX-E''), but you’ll be able to proceed with the import.
 
-
-Some notes:
+**Some notes:**
 
 <blockquote><p>'''Valid columns''': ''Username (or username), Password (or password), Name (or name), First name (or firstName), Surname (or surname), Email (or email), Updated (or lastUpdated), Last login (or lastLogin), Created (or created), Roles (or userRoles), Groups (or userGroups), OUOutput (or organisationUnits), OUCapture (or dataViewOrganisationUnits)''.</p></blockquote></li>
 <blockquote><p>For Roles, OUOutput and OUCapture use || as a delimiter.</p></blockquote></li>
@@ -113,7 +112,7 @@ Some notes:
 
 ### Context actions
 
-Different context actions can be applied to a user or users depending on the type of selection'''. The context action for a single user can be triggered by right-clicking on the row or the 3-dots component''' at the end of a row.
+Different context actions can be applied to a user or users depending on the type of selection. The context action for a single user can be triggered by right-clicking on the row or the 3-dots component at the end of a row.
 
 Multiple selection is allowed by clicking on the checkbox at the beginning of the line or by using ''control + left mouse click'' on rows.
 
