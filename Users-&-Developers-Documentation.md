@@ -66,7 +66,7 @@ The Software has been licensed as GPLv3 and the License can be found at [https:/
 
 The Landing Page displays a list of users with some attribute data. The list allows a selection of fields to be sorted (click the column header) and single/multiple selection of users. You can also filter by name, role, group and organisation unit (capture/output), and see only the users whom you have managing permissions over.
 
-![landing_page](https://github.com/EyeSeeTea/user-extended-app-blessed/assets/108925044/79419e4d-5739-4913-8bc2-e1a7a7a10c27)
+![filtering](https://github.com/EyeSeeTea/user-extended-app-blessed/assets/108925044/09b351fa-fbb7-498e-a256-88f613f2a992)
 
 ### Layout settings
 
