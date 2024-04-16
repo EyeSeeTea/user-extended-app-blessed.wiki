@@ -1,5 +1,10 @@
 **[User-Extended App](https://eyeseetea.github.io/user-extended-app-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) that provides a quick, easy and integrated way to perform common operations to DHIS2 users.
 
+<p align="center">
+  <img src="
+https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/user_extended_featured.webp">
+</p>
+
 ## Features
 
 - **Landing page**: Displays a table of users with key information such as the userRoles, userGroups, Organization Units Capture and Organization Units Output that the user is a part of. Some fields in the list can be sorted (by clicking on the column header) and a single user or multiple users can be selected using the checkboxes. You can also filter by name, role, groups, organisation units, and see only the users whom you have managing permission over. The table layout (which columns are visible) is user-configurable.
@@ -30,10 +35,6 @@
 
 **In single mode**, it works as the regular DHIS2 vanilla feature. **For multiple selections**, the changes can be saved using one of two strategies: _merge_ or _replace_. The **merge strategy will add the selected values to the current ones** each user has, no values will be removed. **Replace**, on the other hand, o**verrides any previous values** and keeps only those selected in this dialog.
 
-<p align="center">
-  <img src="
-https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/user_extended_featured.webp">
-</p>
 
 ## General Aspects
 
