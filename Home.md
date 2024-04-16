@@ -147,7 +147,13 @@ To build the app for production:
 
 d2-ui makes use of [material-ui](http://www.material-ui.com) for rendering more basic components like text fields and lists. It is therefore quite useful to look into this library too when building DHIS2 apps and making use of d2-ui.
 
-## APPLICATION
+## Multilingual Support
+
+User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
+
+In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor. EyeSeeTea can share access to any translator (using their email address) as per request. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. Terms need to be exported and a new version has to be released. 
+
+## APPLICATION: How to use
 
 ### Landing Page
 
@@ -283,12 +289,6 @@ In this mode you will create new users and specify:
 
 ![Summary of actions: Show details Copy In User Assign to organisation units capture Assign to organisation units output Assign roles Assign to groups Remove Edit Disable/Enable Replicate User (from template/table)](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/summary_actions.png)
 
-
-## Multilingual Support
-
-User App provides multilingual support for 4 languages: English, French, Spanish and Arabic. Files can be found at [https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n](https://github.com/EyeSeeTea/user-extended-app-blessed/tree/master/i18n). 
-
-In order to ease the work for the translators, EyeSeeTea has integrated the terms into its translation platform, POEditor. EyeSeeTea can share access to any translator (using their email address) as per request. Note that to translate the terms in POEditor GUI is not enough to get them updated in the User App. Terms need to be exported and a new version has to be released. 
 
 ## Feedback
 
