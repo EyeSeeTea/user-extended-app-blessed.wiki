@@ -103,12 +103,20 @@ Users with usernames that already exist in the system will be moved to the top o
 
 **Some notes:**
 
-<blockquote><p>'''Valid columns''': ''Username (or username), Password (or password), Name (or name), First name (or firstName), Surname (or surname), Email (or email), Updated (or lastUpdated), Last login (or lastLogin), Created (or created), Roles (or userRoles), Groups (or userGroups), OUOutput (or organisationUnits), OUCapture (or dataViewOrganisationUnits)''.</p></blockquote></li>
-<blockquote><p>For Roles, OUOutput and OUCapture use || as a delimiter.</p></blockquote></li>
-<blockquote><p>'''Required columns''': ''Username, Password, First name, Surname''.</p></blockquote></li>
-<blockquote><p>The '''username''' is the field that will be used to identify users (it’s unique and immutable), so you don’t need a ID column in the CSV file to update existing users (it will be ignored).</p></blockquote></li>
-<blockquote><p>'''Password field''': new users require a password; existing users may either write a new one or leave the field empty so the old password is kept.</p></blockquote></li>
-<blockquote><p>Check the warnings icon (right/top) to see non-fatal errors associated with the contents of the imported CSV</p></blockquote></li></ul>
+**Valid columns**: Username (or username), Password (or password), Name (or name), First name (or firstName), Surname (or surname), Email (or email), Updated (or lastUpdated), Last login (or lastLogin), Created (or created), Roles (or userRoles), Groups (or userGroups), OUOutput (or organisationUnits), OUCapture (or dataViewOrganisationUnits)
+
+**Use "||" as a delimiter** for _Roles_, O_UOutput_ and _OUCapture_ 
+
+**Required columns:** Username, Password, First name, Surname
+
+**Username** is the field that **will be used to identify users** (it’s unique and immutable), so you don’t need a ID column in the CSV file to update existing users (it will be ignored).
+
+**Password field**: new users require a password; existing users may either write a new one or leave the field empty so the old password is kept.
+
+**Check the warnings icon** (right/top) to see non-fatal errors associated with the contents of the imported CSV
+
+![import3](https://github.com/EyeSeeTea/user-extended-app-blessed/assets/108925044/9c625141-f2e6-49c4-8404-e5a3927c7d4b)
+
 
 ### Context actions
 
