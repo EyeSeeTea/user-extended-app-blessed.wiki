@@ -133,21 +133,19 @@ Implemented for single selection, it behaves as the regular ''show details'' in 
 
 #### Copy In User
 
-This feature is implemented for single selection. '''It allows someone to copy over various features from a user to one or multiple user'''s. You may choose to copy roles, groups, organisation units capture and organisation units output simultaneously from one user to another using the toggles. You can also choose to copy the attribute values over using the '''merge''' or '''replace''' update strategy. Merge will add the values that are not included in the child user to the child user’s attribute. Replace will eliminate the child user’s attribute and put all of the parent’s values in its place. The modal screen and example is shown below. The toggle for the update strategy is in the top right and the toggles for the various attributes to copy over are on the bottom left if you scroll down.
+This feature is implemented for single selection. It allows someone to copy over various features from a user to one or multiple user's. You may choose to copy roles, groups, organisation units capture and organisation units output simultaneously from one user to another using the toggles. You can also choose to copy the attribute values over using the merge or replace update strategy. Merge will add the values that are not included in the child user to the child user’s attribute. Replace will eliminate the child user’s attribute and put all of the parent’s values in its place. The modal screen and example is shown below. The toggle for the update strategy is in the top right and the toggles for the various attributes to copy over are on the bottom left if you scroll down.
 
 
 #### Assign to organisation units capture
 
-Implemented for single and multiple selection. In single mode, it will work as the regular DHIS2 vanilla organisation units assignment. You can find this in the user form, a multi-select panel labeled ''Data capture and maintenance organisation units''. See DHIS2 Documentation for further information.
+Implemented for single and multiple selection. In single mode, it will work as the regular DHIS2 vanilla organisation units assignment. You can find this in the user form, a multi-select panel labeled "Data capture and maintenance organisation units". See DHIS2 Documentation for further information.
 
-If multiple rows are selected, its behavior will be slightly different. First, '''it will select only those organisation units capture common to all the selected users'''. Secondly, the changes can be saved using one of two strategies: '''merge''' or '''replace'''. '''The ''merge'' strategy will add the selected organisation units to the current values each user had, no values will be removed. ''Replace'' on the other hand will override any previous values and keep only those selected''' in this dialog.
-
-Which corresponds to dhis-web-user:
+If multiple rows are selected, its behavior will be slightly different. First, it will select only those organisation units capture common to all the selected users. Secondly, the changes can be saved using one of two strategies: merge or replace. The merge strategy will add the selected organisation units to the current values each user had, no values will be removed. ''Replace'' on the other hand will override any previous values and keep only those selected in this dialog.
 
 
 #### Assign to organisation units output 
 
-This does the same as the “''assign to organisation units capture”'' action, but setting the field ''Data output and analysis organisation units.''
+This does the same as the “assign to organisation units capture” action, but setting the field ''Data output and analysis organisation units.
 
 #### Assign roles 
 
@@ -175,17 +173,15 @@ This action sets the user’s enabled/disabled status. Available for single and 
 
 ####  Replicate user 
 
-This action is available only on single selection mode. It creates new users with the same '''profile information''', '''data capture/output organisation units''', '''user roles, user group''' membership, and '''dimension restrictions''' as the original user. At this moment, only [https://docs.dhis2.org/2.30/en/user/html/dhis2_user_manual_en_full.html#user_account_preferences ''user’s settings''] are not cloned, due to current API limitations.
-
-The replicate menu opens a sub-menu with two modes:
+This action is available only on single selection mode. It creates new users with the same profile information, data capture/output organisation units, user roles, user group membership, and dimension restrictions as the original user. The replicate menu opens a sub-menu with two modes:
 
 #####  From Template 
 
 In this mode you will replicate users and specify:
 
-<blockquote><p>The number of users to create (required, max value: 100)</p></blockquote></li>
-<blockquote><p>Username template (required). The special string ''$index'' must be used somewhere in the template so new users have a different username. ''$index'' counter starts at 1.</p></blockquote></li>
-<blockquote><p>Password template (required). You can also use ''$index'', but it’s not compulsory, different users may have the same password. Server-enforced validations apply.</p></blockquote></li></ul>
+* The number of users to create (required, max value: 100)
+* Username template (required). The special string ''$index'' must be used somewhere in the template so new users have a different username. ''$index'' counter starts at 1.
+* Password template (required). You can also use ''$index'', but it’s not compulsory, different users may have the same password. Server-enforced validations apply.
 
 This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, admin_5/District123_5''.
 
@@ -193,15 +189,12 @@ This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, 
 
 In this mode you will create new users and specify:
 
-<blockquote><p>Username (required). Must be unique.</p></blockquote></li>
-<blockquote><p>Password (required). Server-enforced validations apply.</p></blockquote></li>
-<blockquote><p>Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.</p></blockquote></li></ul>
+Username (required). Must be unique.
+Password (required). Server-enforced validations apply.
+Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.
 
 
 ### Summary of actions
-
-
-![Summary of actions: Show details Copy In User Assign to organisation units capture Assign to organisation units output Assign roles Assign to groups Remove Edit Disable/Enable Replicate User (from template/table)](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/summary_actions.png)
 
 
 
