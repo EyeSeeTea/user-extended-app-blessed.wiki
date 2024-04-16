@@ -65,45 +65,45 @@ For each release, you can find a brief description of the changes, improvements 
 
 Make sure you have, at least, the following versions of ''node'' and ''npm'':
 
-- ''node'' version v16.11.10 or higher.
+`- ''node'' version v16.11.10 or higher.`
 
-- ''npm'' version v6.14.15 or higher.
+`- ''npm'' version v6.14.15 or higher.`
 
 Use the following commands to check your current versions:
 
-''node -v''
+`''node -v''`
 
-''npm -v''
+`''npm -v''`
 
-'''Getting started'''
+### Getting started
 
 Clone the repository from github and checkout the development branch with the following commands:
 
-''git clone https://github.com/EyeSeeTea/user-extended-app''
+`''git clone https://github.com/EyeSeeTea/user-extended-app''`
 
-''git checkout development''
+`''git checkout development''`
 
 Install the dependencies:
 
-''npm install''
+`''npm install''`
 
 This app uses a special version of d2-ui so you will have to clone this module from github and checkout the ''user-extended-app'' branch, as follows:
 
-''git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']''
+`''git clone [https://github.com/EyeSeeTea/d2-ui.git ''https://github.com/EyeSeeTea/d2-ui.git'']''`
 
-''git checkout user-extended-app''
+`''git checkout user-extended-app''`
 
 Then you will have to install the dependencies and build the repo:
 
-''npm install''
+`''npm install''`
 
-''npm run build-only''
+`''npm run build-only''`
 
 Finally you will have to link the application with the local module using:
 
-''npm link // runs inside d2-ui''
+`''npm link // runs inside d2-ui''`
 
-''npm link d2-ui // runs inside user-extended-app''
+`''npm link d2-ui // runs inside user-extended-app''`
 
 To set up your DHIS2 instance so that it works with the development service, you will need to add the development server’s address to the CORS whitelist. You can do this within the DHIS2 Settings app under the '''Access''' section. Upon selecting the access tab, add ''http://localhost:8081'' -and any other development URL- to the CORS Whitelist.
 
@@ -115,21 +115,21 @@ This should enable you to run the following node commands:
 
 To run the development server:
 
-''npm start''
+`''npm start''`
 
 If d2-ui has been changed, you will have to rebuild it:
 
-''npm run build-only // at d2-ui folder''
+`''npm run build-only // at d2-ui folder''`
 
 To check the code style for both the JS and SCSS files, run:
 
-''npm run lint''
+`''npm run lint''`
 
 To build the app for production:
 
-''cp app-config/app-config-[ORG].json app-config.json''
+`''cp app-config/app-config-[ORG].json app-config.json''`
 
-''npm build''
+`''npm build''`
 
 
 
@@ -137,15 +137,15 @@ To build the app for production:
 
 ### React
 
-[https://facebook.github.io/react/ ''React''] is the ''view'' part of the front-end applications, it has a component based architecture. At DHIS2 we also take advantage of the JSX syntax that is generally used with React.
+[React](https://facebook.github.io/react/) is the "view" part of the front-end applications, it has a component based architecture. At DHIS2 we also take advantage of the JSX syntax that is generally used with React.
 
 ### d2, d2-ui
 
-[https://github.com/dhis2/d2 ''d2''] is the DHIS2 abstraction library that allows you to communicate with the DHIS2 api in a programmatic way. [https://github.com/dhis2/d2-ui ''d2-ui''] is the user-interface component library built on top of d2 to allow reusing common components for DHIS2 applications. d2-ui also contains our own application that wires code through its ''stores'' and ''actions''.
+[d2](https://github.com/dhis2/d2) is the DHIS2 abstraction library that allows you to communicate with the DHIS2 api in a programmatic way. [d2-ui](https://github.com/dhis2/d2-ui) is the user-interface component library built on top of d2 to allow reusing common components for DHIS2 applications. d2-ui also contains our own application that wires code through its "stores" and "actions".
 
 ### material-ui
 
-d2-ui makes use of [http://www.material-ui.com ''material-ui''] for rendering more basic components like text fields and lists. It is therefore quite useful to look into this library too when building DHIS2 apps and making use of d2-ui.
+d2-ui makes use of [material-ui](http://www.material-ui.com) for rendering more basic components like text fields and lists. It is therefore quite useful to look into this library too when building DHIS2 apps and making use of d2-ui.
 
 ## APPLICATION
 
@@ -157,12 +157,12 @@ The Landing Page displays a list of users with some attribute data. The list all
 
 ### Layout settings
 
-The list of columns that are seen in the user table can be configured by clicking the gear icon ('''Layout settings''') on the top/right table. This will open a modal dialog screen. The settings will be saved in the user’s private DHIS2 storage area.
+The list of columns that are seen in the user table can be configured by clicking the gear icon "Layout settings" on the top/right table. This will open a modal dialog screen. The settings will be saved in the user’s private DHIS2 storage area.
 
 
 ### Export to CSV
 
-This feature exports the current filters and visible columns to a CSV. You can select which users will be exported by filtering by name, role, group, organization unit and output. You can also choose which columns will be exported by filtering out the columns as described in the layout settings section. After applying the user filters, column filters and other sorting features, click on the top/right icon of the header (up and down arrows) then click '''Export.'''
+This feature exports the current filters and visible columns to a CSV. You can select which users will be exported by filtering by name, role, group, organization unit and output. You can also choose which columns will be exported by filtering out the columns as described in the layout settings section. After applying the user filters, column filters and other sorting features, click on the top/right icon of the header (up and down arrows) then click "Export".
 
 
 A CSV file (''users-DATA.csv'') containing the filtered users (unpaginated) will be downloaded:
@@ -170,19 +170,19 @@ A CSV file (''users-DATA.csv'') containing the filtered users (unpaginated) will
 
 ### Import from CSV
 
-To import a view (with predefined filters and sorting), click on the top/right icon of the header (up and down arrows) then click: '''Import'''
+To import a view (with predefined filters and sorting), click on the top/right icon of the header (up and down arrows) then click: "Import"
 
 A browser file-selector will open. Select a CSV file on your computer. An example of a CSV file is:
 
-Username,Password,&quot;First name&quot;,Surname,Roles
+`Username,Password,&quot;First name&quot;,Surname,Roles`
 
-traore_2,Test123$,Alain,Traore,&quot;Facility tracker&quot;
+`traore_2,Test123$,Alain,Traore,&quot;Facility tracker&quot;`
 
-bombali_2,Test123$,Bombali,District,&quot;M and E Officer&quot;
+`bombali_2,Test123$,Bombali,District,&quot;M and E Officer&quot;`
 
-konan_2,Test123$,Didier,Konan,&quot;M and E Officer, User manager&quot;
+`konan_2,Test123$,Didier,Konan,&quot;M and E Officer, User manager&quot;`
 
-donor,Test123$,Donor,User,Superuser
+`donor,Test123$,Donor,User,Superuser`
 
 When the CSV file is selected, a dialog containing the data will open:
 
@@ -191,13 +191,12 @@ Users with usernames that already exist in the system will be moved to the top o
 
 Some notes:
 
-<ul>
-<li><blockquote><p>'''Valid columns''': ''Username (or username), Password (or password), Name (or name), First name (or firstName), Surname (or surname), Email (or email), Updated (or lastUpdated), Last login (or lastLogin), Created (or created), Roles (or userRoles), Groups (or userGroups), OUOutput (or organisationUnits), OUCapture (or dataViewOrganisationUnits)''.</p></blockquote></li>
-<li><blockquote><p>For Roles, OUOutput and OUCapture use || as a delimiter.</p></blockquote></li>
-<li><blockquote><p>'''Required columns''': ''Username, Password, First name, Surname''.</p></blockquote></li>
-<li><blockquote><p>The '''username''' is the field that will be used to identify users (it’s unique and immutable), so you don’t need a ID column in the CSV file to update existing users (it will be ignored).</p></blockquote></li>
-<li><blockquote><p>'''Password field''': new users require a password; existing users may either write a new one or leave the field empty so the old password is kept.</p></blockquote></li>
-<li><blockquote><p>Check the warnings icon (right/top) to see non-fatal errors associated with the contents of the imported CSV</p></blockquote></li></ul>
+<blockquote><p>'''Valid columns''': ''Username (or username), Password (or password), Name (or name), First name (or firstName), Surname (or surname), Email (or email), Updated (or lastUpdated), Last login (or lastLogin), Created (or created), Roles (or userRoles), Groups (or userGroups), OUOutput (or organisationUnits), OUCapture (or dataViewOrganisationUnits)''.</p></blockquote></li>
+<blockquote><p>For Roles, OUOutput and OUCapture use || as a delimiter.</p></blockquote></li>
+<blockquote><p>'''Required columns''': ''Username, Password, First name, Surname''.</p></blockquote></li>
+<blockquote><p>The '''username''' is the field that will be used to identify users (it’s unique and immutable), so you don’t need a ID column in the CSV file to update existing users (it will be ignored).</p></blockquote></li>
+<blockquote><p>'''Password field''': new users require a password; existing users may either write a new one or leave the field empty so the old password is kept.</p></blockquote></li>
+<blockquote><p>Check the warnings icon (right/top) to see non-fatal errors associated with the contents of the imported CSV</p></blockquote></li></ul>
 
 ### Context actions
 
@@ -266,12 +265,9 @@ The replicate menu opens a sub-menu with two modes:
 
 In this mode you will replicate users and specify:
 
-<ul>
-<li><blockquote><p>The number of users to create (required, max value: 100)</p></blockquote></li>
-<li><blockquote><p>Username template (required). The special string ''$index'' must be used somewhere in the template so new users have a different username. ''$index'' counter starts at 1.</p></blockquote></li>
-<li><blockquote><p>Password template (required). You can also use ''$index'', but it’s not compulsory, different users may have the same password. Server-enforced validations apply.</p></blockquote></li></ul>
-
-[[File:media/image15.png|553x252px]]
+<blockquote><p>The number of users to create (required, max value: 100)</p></blockquote></li>
+<blockquote><p>Username template (required). The special string ''$index'' must be used somewhere in the template so new users have a different username. ''$index'' counter starts at 1.</p></blockquote></li>
+<blockquote><p>Password template (required). You can also use ''$index'', but it’s not compulsory, different users may have the same password. Server-enforced validations apply.</p></blockquote></li></ul>
 
 This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, admin_5/District123_5''.
 
@@ -279,13 +275,15 @@ This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, 
 
 In this mode you will create new users and specify:
 
-<ul>
-<li><blockquote><p>Username (required). Must be unique.</p></blockquote></li>
-<li><blockquote><p>Password (required). Server-enforced validations apply.</p></blockquote></li>
-<li><blockquote><p>Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.</p></blockquote></li></ul>
+<blockquote><p>Username (required). Must be unique.</p></blockquote></li>
+<blockquote><p>Password (required). Server-enforced validations apply.</p></blockquote></li>
+<blockquote><p>Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.</p></blockquote></li></ul>
 
 
 ### Summary of actions
+
+
+![Summary of actions: Show details Copy In User Assign to organisation units capture Assign to organisation units output Assign roles Assign to groups Remove Edit Disable/Enable Replicate User (from template/table)](https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/summary_actions.png)
 
 
 ## MULTILINGUAL SUPPORT
