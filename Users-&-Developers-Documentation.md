@@ -185,9 +185,9 @@ This would create 5 users: ''admin_1/District123_1, admin_2/District123_2, …, 
 
 In this mode you will create new users and specify:
 
-Username (required). Must be unique.
-Password (required). Server-enforced validations apply.
-Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.
+* Username (required). Must be unique.
+* Password (required). Server-enforced validations apply.
+* Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.
 
 ### Summary of actions
 
