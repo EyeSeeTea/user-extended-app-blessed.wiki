@@ -196,7 +196,7 @@ Other optional fields: First name, Surname, Email, Organisation units, Organisat
 
 ### Summary of actions
 
-
+![actions](https://github.com/EyeSeeTea/user-extended-app-blessed/assets/108925044/208f26e2-6e74-4dc7-b785-3b66b1b047ec)
 
 ## Development Environment
 
