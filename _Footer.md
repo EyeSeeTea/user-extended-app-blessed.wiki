@@ -1,1 +1,2 @@
-![](https://eyeseetea.com/wp-content/uploads/2018/06/cropped-EyeSeeTea-logo.png)
+![Logo eyeseetea](  https://eyeseetea.com/wp-content/uploads/2018/06/cropped-EyeSeeTea-logo.png)
+<img align="right" width="500" height="80" src="https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/logo.png">
