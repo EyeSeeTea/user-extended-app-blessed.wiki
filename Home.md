@@ -30,6 +30,11 @@
 
 In single mode, it works as the regular DHIS2 vanilla feature. For multiple selections, the changes can be saved using one of two strategies: ''merge'' or ''replace''. The merge strategy will add the selected values to the current values each user had, no values will be removed. Replace, on the other hand, overrides any previous values and keeps only those selected in this dialog.
 
+<p align="center">
+  <img src="
+https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/user_extended_featured.webp">
+</p>
+
 ## General Aspects
 
 ### Developed by 
@@ -241,6 +246,9 @@ Finally you will have to link the application with the local module using:
 `npm link d2-ui // runs inside user-extended-app`
 
 To set up your DHIS2 instance so that it works with the development service, you will need to add the development server’s address to the CORS whitelist. You can do this within the DHIS2 Settings app under the '''Access''' section. Upon selecting the access tab, add ''http://localhost:8081'' -and any other development URL- to the CORS Whitelist.
+
+![Uploading dhis2_conf_CORS.png…]()
+
 
 The starter app will look for a DHIS 2 development instance configuration in ‘$DHIS2_HOME/config’. So for example if your ''DHIS2_HOME'' environment variable is set to ''~/.dhis2'', the starter app will look for ''/.dhis2/config.js'' and then ''~/.dhis2/config.json'' and load the first one it can find. If no environment variable is defined or no file can be found, the application will try to load the configuration from the application root folder (typically user-extended-app). Assuming your code is at ''~/user-extended-app'', the app will try to load ''~/user-extended-app/config.js'' and afterwards ''~/user-extended-app/config.json''. You can find a template for this file in the root, ''config.js.template'', Rename and modify it with the appropriate parameters.
 
