@@ -124,7 +124,6 @@ Different context actions can be applied to a user or users depending on the typ
 
 Multiple selection is allowed by clicking on the checkbox at the beginning of the line or by using ''control + left mouse click'' on rows.
 
-
 A brief description of each of the context actions can be found as follows:
 
 #### Show details
@@ -151,13 +150,10 @@ This does the same as the “assign to organisation units capture” action, but
 
 Available for single and multiple selections, this action opens a multi-select dialog to assign one or more user roles to a user or set of users. The merge/replace strategies work the same way as the organisation unit dialogs.
 
-In the in-built Users app form:
 
 #### Assign to groups 
 
 Available for single and multiple selections, this action opens a multi-select dialog to assign one or more user groups to a user or set of users. The merge/replace strategies work the same way as the organisation unit dialogs.
-
-In the in-built Users app form:
 
 ####  Remove 
 
@@ -192,7 +188,6 @@ In this mode you will create new users and specify:
 Username (required). Must be unique.
 Password (required). Server-enforced validations apply.
 Other optional fields: First name, Surname, Email, Organisation units, Organisation units output. When any of those fields are left blank, it will use values from the original user.
-
 
 ### Summary of actions
 
