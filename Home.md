@@ -46,6 +46,9 @@ https://github.com/EyeSeeTea/user-extended-app-blessed/blob/gh-pages/img/user_ex
 
 This application has been funded by the the Norwegian Refugee Council (NRC), the WHO Global Malaria Programme, Samaritan’s Purse and Medecins Sans Frontières (MSF) to support countries in strengthening the collection and use of health data by using DHIS2.
 
+The WHO Integrated Data Platform (WIDP), where several WHO departments and units share a dedicated hosting and maintenance provided by EyeSeeTea, back some specific new features. The Long Term Agreement EyeSeeTea holds with WHO for this maintenance includes the maintenance of this application, ensuring that this application will always work at least with the last version of WIDP. 
+
+
 ### DHIS2 Versions
 
 This application has been specifically developed for DHIS2 versions 2.35-2.38.
