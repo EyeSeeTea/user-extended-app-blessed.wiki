@@ -48,6 +48,8 @@ This application has been funded by the the Norwegian Refugee Council (NRC), the
 
 The WHO Integrated Data Platform (WIDP), where several WHO departments and units share a dedicated hosting and maintenance provided by EyeSeeTea, back some specific new features. The Long Term Agreement EyeSeeTea holds with WHO for this maintenance includes the maintenance of this application, ensuring that this application will always work at least with the last version of WIDP. 
 
+You can also [support our work  through a one-time contribution or becoming a regular github sponsor](https://github.com/sponsors/EyeSeeTea).
+
 
 ### DHIS2 Versions
 
