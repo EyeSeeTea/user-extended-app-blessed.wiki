@@ -1,3 +1,6 @@
+⚠️ **Repository Archived.** This repository is no longer maintained. To ensure you have the latest features and support, please use our updated version here:  
+And don't miss out on latest developments and DHIS2 news! Follow us on [Linkedin]() and the [DHIS2 Community of Practice](). 
+
 **[User-Extended App](https://eyeseetea.github.io/user-extended-app-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) that provides a quick, easy and integrated way to perform common operations to DHIS2 users.
 
 <p align="center">
